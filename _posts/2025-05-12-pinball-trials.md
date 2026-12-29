@@ -1,7 +1,7 @@
 ---
 title: Pinball Trials
 layout: post
-summary: A mechianics-led single-player racing game prototype made in Unreal Engine to develop my skills in Mechanics Design and Project Management.
+summary: A mechianics-led single-player racing game prototype made in Unreal Engine to develop my skills in Level Design and Project Management.
 author: Lucius
 date: 2026-10-21
 category: portfolio
@@ -29,6 +29,6 @@ Pinball Trials consists of three levels, each more difficult than the last, desi
 
 Creating a variety of multiplicative mechanics that worked well alongside the 'Speedrunning' theme of the game was the primary goal of the project.
 
-I learned to use several Project Management techniques in this project including; Moscow, Kanban Frameworks and my preferred method, Agile Methodologies. Recently I revisited agile methodologies to optimise my preferred method of study and have been seeing greaat success with 'Pomodoro Timers'.
+I learned to use several Project Management techniques in this project including; Moscow, Kanban Frameworks and my preferred method, Agile Methodologies. Recently I revisited agile methodologies to optimise my preferred method of study and have been seeing great success with 'Pomodoro Timers'.
 
 
